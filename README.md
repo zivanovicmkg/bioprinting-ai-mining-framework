@@ -1,6 +1,6 @@
 # bioprinting-ai-mining-framework
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19885393.svg)](https://doi.org/10.5281/zenodo.19885393)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.13+](https://img.shields.io/badge/python-3.13+-blue.svg)](https://www.python.org/downloads/)
 
@@ -132,7 +132,7 @@ review article:
 **Software:**
 
 > Živanović, M. N. (2026). *bioprinting-ai-mining-framework* (v1.0.0)
-> [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+> [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.19885393
 
 **Associated paper:**
 
