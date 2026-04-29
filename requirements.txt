@@ -1,0 +1,14 @@
+# bioprinting-ai-mining-framework — runtime dependencies
+# Versions correspond to the environment used to produce the published results.
+# Newer minor versions are likely compatible.
+
+biopython>=1.86
+matplotlib>=3.10
+numpy>=2.0
+openpyxl>=3.1
+pandas>=2.2
+PyYAML>=6.0
+requests>=2.32
+seaborn>=0.13
+tqdm>=4.66
+urllib3>=2.0

@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this framework, please cite it as below."
+type: software
+title: "bioprinting-ai-mining-framework"
+version: "1.0.0"
+abstract: >-
+  A reproducible four-axis literature mining framework for systematic
+  analysis of the intersection between 3D bioprinting and artificial
+  intelligence. Provides configuration-driven PubMed querying via NCBI
+  Entrez, citation enrichment via OpenAlex with Crossref cross-check,
+  cross-query deduplication, and JFB-compliant TIFF figure generation.
+  Used to produce the quantitative backbone of the review article
+  "Next Phase is AI-Native 3D Bioprinting".
+authors:
+  - family-names: "Živanović"
+    given-names: "Marko N."
+    affiliation: "University of Kragujevac, Serbia"
+    email: "marko.zivanovic@uni.kg.ac.rs"
+repository-code: "https://github.com/zivanovicmkg/bioprinting-ai-mining-framework"
+license: MIT
+keywords:
+  - "literature mining"
+  - "systematic review"
+  - "3D bioprinting"
+  - "artificial intelligence"
+  - "PubMed"
+  - "OpenAlex"
+  - "bibliometrics"
+  - "Python"
+preferred-citation:
+  type: article
+  title: "Next Phase is AI-Native 3D Bioprinting"
+  authors:
+    - family-names: "Zdravković"
+      given-names: "Nebojša"
+    - family-names: "Živanović"
+      given-names: "Marko N."
+  journal: "Journal of Functional Biomaterials"
+  year: 2026
+  notes: "Under review."

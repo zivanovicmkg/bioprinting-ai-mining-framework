@@ -1,0 +1,448 @@
+# ============================================================
+# Bioprinting + AI Literature Mining — Search Configuration
+# ============================================================
+# Four axes:
+#   BIO  = 3D bioprinting (technology substrate)
+#   AIF  = AI function in pipeline (what AI does) — 6 sub-axes
+#   AIM  = AI method (how AI does it)
+#   APP  = Application / target tissue
+# ============================================================
+# Version 3: AIF + APP synonyms expanded based on diagnostic v2
+# Three new APP categories added: liver, cornea, cardiac
+# ============================================================
+
+# Email — required by NCBI Entrez and used as polite-pool identifier
+# for OpenAlex, Crossref, Unpaywall.
+email: "marko.zivanovic@uni.kg.ac.rs"
+
+# Time range
+year_start: 2015
+year_end: 2026
+
+# PubMed publication types filter
+pubtypes: '(review[Publication Type] OR journal article[Publication Type])'
+
+# Sleep between API calls (seconds) — be polite
+sleep_sec: 0.4
+
+# ============================================================
+# AXIS A — BIOPRINTING (BIO) — STRICT
+# ============================================================
+bio_terms:
+  title_abstract:
+    - "3D bioprinting"
+    - "3D bioprinted"
+    - "three-dimensional bioprinting"
+    - "three dimensional bioprinting"
+    - "bioprinting"
+    - "bioprinted"
+    - "extrusion bioprinting"
+    - "inkjet bioprinting"
+    - "stereolithography bioprinting"
+    - "DLP bioprinting"
+    - "digital light processing bioprinting"
+    - "laser-assisted bioprinting"
+    - "laser assisted bioprinting"
+    - "bioink"
+    - "bio-ink"
+    - "bio ink"
+    - "biofabrication"
+  mesh:
+    - "Bioprinting"
+
+# ============================================================
+# AXIS B — AI FUNCTION (AIF) — split into 6 sub-axes
+# Each sub-axis maps to a subsection of Section 3 in the paper
+# ============================================================
+aif_terms:
+  # AIF-1: Bioink design
+  bioink_design:
+    title_abstract:
+      - "bioink design"
+      - "bioink formulation"
+      - "bioink optimization"
+      - "bioink precursor"
+      - "printability prediction"
+      - "rheology prediction"
+      - "crosslinking prediction"
+      - "viscosity prediction"
+      - "stiffness prediction"
+      - "mechanical property prediction"
+      - "hydrogel optimization"
+
+  # AIF-2: Process parameter optimization
+  process_optimization:
+    title_abstract:
+      - "process optimization"
+      - "parameter optimization"
+      - "print parameter"
+      - "printing parameter"
+      - "process parameter"
+      - "printing condition"
+      - "fabrication parameter"
+      - "nozzle pressure"
+      - "extrusion parameter"
+      - "process control"
+
+  # AIF-3: Real-time monitoring & quality control
+  realtime_monitoring:
+    title_abstract:
+      - "real-time monitoring"
+      - "in-process monitoring"
+      - "quality control"
+      - "defect detection"
+      - "in-situ monitoring"
+      - "process monitoring"
+      - "vision-based"
+      - "machine vision"
+      - "optical coherence"
+      - "image-based monitoring"
+      - "automated detection"
+      - "label-free"
+
+  # AIF-4: Cell viability & biological outcome prediction
+  viability_prediction:
+    title_abstract:
+      - "cell viability prediction"
+      - "viability assessment"
+      - "biological outcome"
+      - "differentiation prediction"
+      - "maturation prediction"
+      - "proliferation prediction"
+      - "outcome prediction"
+
+  # AIF-5: Scaffold architecture / function matching
+  scaffold_function:
+    title_abstract:
+      - "scaffold design"
+      - "architecture optimization"
+      - "topology optimization"
+      - "structure-function"
+      - "mechanical performance prediction"
+      - "porosity optimization"
+      - "quality prediction"
+      - "print quality"
+      - "structural prediction"
+      - "fidelity prediction"
+
+  # AIF-6: Translation / personalization
+  translation:
+    title_abstract:
+      - "patient-specific"
+      - "personalized"
+      - "patient specific"
+      - "personalised"
+      - "clinical translation"
+      - "manufacturing standardization"
+      - "regulatory aspect"
+      - "regulatory framework"
+      - "clinical application"
+      - "translational"
+
+# ============================================================
+# AXIS C — AI METHOD (AIM)
+# ============================================================
+aim_terms:
+  general:
+    title_abstract:
+      - "artificial intelligence"
+      - "machine learning"
+      - "deep learning"
+      - "neural network"
+      - "predictive model"
+      - "data-driven"
+    mesh:
+      - "Artificial Intelligence"
+      - "Machine Learning"
+      - "Deep Learning"
+      - "Neural Networks, Computer"
+
+  machine_learning:
+    title_abstract:
+      - "machine learning"
+      - "random forest"
+      - "support vector"
+      - "gradient boosting"
+      - "XGBoost"
+
+  deep_learning:
+    title_abstract:
+      - "deep learning"
+      - "convolutional neural network"
+      - "CNN"
+      - "deep neural network"
+      - "transformer"
+
+  computer_vision:
+    title_abstract:
+      - "computer vision"
+      - "image analysis"
+      - "image segmentation"
+      - "image classification"
+
+  generative:
+    title_abstract:
+      - "generative model"
+      - "generative adversarial"
+      - "GAN"
+      - "diffusion model"
+      - "variational autoencoder"
+
+  reinforcement:
+    title_abstract:
+      - "reinforcement learning"
+      - "closed-loop optimization"
+      - "active learning"
+      - "Bayesian optimization"
+
+  digital_twin:
+    title_abstract:
+      - "digital twin"
+      - "digital twins"
+      - "in silico twin"
+
+# ============================================================
+# AXIS D — APPLICATION (APP)
+# ============================================================
+app_terms:
+  bone:
+    title_abstract:
+      - "bone regeneration"
+      - "bone tissue"
+      - "bone scaffold"
+      - "bone defect"
+      - "osteogenesis"
+      - "skeletal"
+      - "craniofacial"
+
+  cartilage:
+    title_abstract:
+      - "cartilage regeneration"
+      - "cartilage tissue"
+      - "chondrogenesis"
+      - "osteochondral"
+      - "articular cartilage"
+      - "meniscus"
+      - "knee"
+
+  skin:
+    title_abstract:
+      - "skin regeneration"
+      - "skin tissue"
+      - "wound healing"
+      - "dermal"
+
+  vascular:
+    title_abstract:
+      - "vascular tissue"
+      - "vascularization"
+      - "blood vessel"
+      - "vascularisation"
+
+  neural:
+    title_abstract:
+      - "neural tissue"
+      - "neural tissues"
+      - "nerve regeneration"
+      - "neural scaffold"
+      - "brain tissue"
+      - "spinal cord"
+      - "neural construct"
+
+  organoid:
+    title_abstract:
+      - "organoid"
+      - "organoids"
+      - "spheroid"
+      - "spheroids"
+      - "tumor model"
+      - "tumour model"
+      - "disease model"
+      - "cancer model"
+      - "cancer research"
+      - "glioma"
+      - "tumor"
+      - "tumour"
+
+  liver:
+    title_abstract:
+      - "liver tissue"
+      - "liver scaffold"
+      - "hepatic"
+      - "hepatocyte"
+      - "liver regeneration"
+
+  cornea:
+    title_abstract:
+      - "corneal"
+      - "cornea"
+      - "corneal tissue"
+
+  cardiac:
+    title_abstract:
+      - "cardiac tissue"
+      - "heart tissue"
+      - "myocardial"
+      - "cardiac scaffold"
+      - "cardiomyocyte"
+
+# ============================================================
+# QUERIES — what we actually run
+# ============================================================
+queries:
+
+  # --- Macro picture (3 queries) ---
+  - name: "bio_all"
+    description: "All bioprinting literature (baseline)"
+    blocks:
+      - axis: bio
+
+  - name: "aim_all"
+    description: "All AI literature (baseline, no bioprinting filter)"
+    blocks:
+      - axis: aim
+        sub: general
+
+  - name: "bio_x_aim"
+    description: "Core intersection: bioprinting + AI (any method)"
+    blocks:
+      - axis: bio
+      - axis: aim
+        sub: general
+
+  # --- AI function sub-axes (6 queries) — feeds Section 3 ---
+  - name: "bio_aif_bioink_design"
+    description: "Section 3.1 — AI for bioink design"
+    blocks:
+      - axis: bio
+      - axis: aim
+        sub: general
+      - axis: aif
+        sub: bioink_design
+
+  - name: "bio_aif_process_opt"
+    description: "Section 3.2 — AI for process optimization"
+    blocks:
+      - axis: bio
+      - axis: aim
+        sub: general
+      - axis: aif
+        sub: process_optimization
+
+  - name: "bio_aif_monitoring"
+    description: "Section 3.3 — AI for real-time monitoring"
+    blocks:
+      - axis: bio
+      - axis: aim
+        sub: general
+      - axis: aif
+        sub: realtime_monitoring
+
+  - name: "bio_aif_viability"
+    description: "Section 3.4 — AI for viability/outcome prediction"
+    blocks:
+      - axis: bio
+      - axis: aim
+        sub: general
+      - axis: aif
+        sub: viability_prediction
+
+  - name: "bio_aif_scaffold"
+    description: "Section 3.5 — AI for scaffold/function matching"
+    blocks:
+      - axis: bio
+      - axis: aim
+        sub: general
+      - axis: aif
+        sub: scaffold_function
+
+  - name: "bio_aif_translation"
+    description: "Section 3.6 — AI for translation/personalization"
+    blocks:
+      - axis: bio
+      - axis: aim
+        sub: general
+      - axis: aif
+        sub: translation
+
+  # --- Application sub-axes (9 queries) — feeds Section 6 ---
+  - name: "bio_app_bone"
+    description: "Bioprinting + AI for bone"
+    blocks:
+      - axis: bio
+      - axis: aim
+        sub: general
+      - axis: app
+        sub: bone
+
+  - name: "bio_app_cartilage"
+    description: "Bioprinting + AI for cartilage"
+    blocks:
+      - axis: bio
+      - axis: aim
+        sub: general
+      - axis: app
+        sub: cartilage
+
+  - name: "bio_app_skin"
+    description: "Bioprinting + AI for skin"
+    blocks:
+      - axis: bio
+      - axis: aim
+        sub: general
+      - axis: app
+        sub: skin
+
+  - name: "bio_app_vascular"
+    description: "Bioprinting + AI for vascular"
+    blocks:
+      - axis: bio
+      - axis: aim
+        sub: general
+      - axis: app
+        sub: vascular
+
+  - name: "bio_app_neural"
+    description: "Bioprinting + AI for neural"
+    blocks:
+      - axis: bio
+      - axis: aim
+        sub: general
+      - axis: app
+        sub: neural
+
+  - name: "bio_app_organoid"
+    description: "Bioprinting + AI for organoid/tumor models"
+    blocks:
+      - axis: bio
+      - axis: aim
+        sub: general
+      - axis: app
+        sub: organoid
+
+  - name: "bio_app_liver"
+    description: "Bioprinting + AI for liver"
+    blocks:
+      - axis: bio
+      - axis: aim
+        sub: general
+      - axis: app
+        sub: liver
+
+  - name: "bio_app_cornea"
+    description: "Bioprinting + AI for cornea"
+    blocks:
+      - axis: bio
+      - axis: aim
+        sub: general
+      - axis: app
+        sub: cornea
+
+  - name: "bio_app_cardiac"
+    description: "Bioprinting + AI for cardiac"
+    blocks:
+      - axis: bio
+      - axis: aim
+        sub: general
+      - axis: app
+        sub: cardiac
