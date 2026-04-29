@@ -3,6 +3,8 @@ message: "If you use this framework, please cite it as below."
 type: software
 title: "bioprinting-ai-mining-framework"
 version: "1.0.0"
+doi: 10.5281/zenodo.19885393
+date-released: 2026-04-29
 abstract: >-
   A reproducible four-axis literature mining framework for systematic
   analysis of the intersection between 3D bioprinting and artificial
